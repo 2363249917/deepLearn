@@ -38,9 +38,7 @@
 │   ├── sentiment_summary.txt     # 情绪与有效情绪汇总统计
 │   ├── cache/                   # 中间缓存数据
 │   └── figures/                  # 实证图表（PNG）
-├── 论文初稿.docx
-├── 论文初稿.md
-└── README.md
+
 ```
 
 ## 三、运行环境与依赖
